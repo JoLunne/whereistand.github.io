@@ -18,5 +18,3 @@ The posts fall roughly into four categories:
 - **59° North**: about Sweden and Europe.
 
 Most posts are available in both Chinese and English.
-
-Contact: 

@@ -1,14 +1,14 @@
 ---
-title: "Dad and I"
+title: "My Dad and I"
 date: 2026-04-05T01:00:00+01:00
-lastmod: 2026-04-05T01:00:00+01:00
+lastmod: 2026-11-12T22:49:00+01:00
 draft: false
 categories: ["Life's Gift"]
 
 # featuredImage:
 # eaturedImagePreview:
 ---
-It’s been a month since I arrived in Sweden. Yesterday, while at the shooting club, I suddenly missed Dad — my dad.
+It’s been a month since I arrived in Sweden. Yesterday, while at the shooting club, I suddenly missed my dad.
 
 When I was little, I loved shooting games. It’s probably a boy thing. My mom thought it was dangerous, so Dad would secretly take me to the children's park to play. When he saw I couldn't win a prize, he’d step in and try himself. If he failed too, our only consolation was going together to eat cheap starch sausages from a street vendor. Buying flowers and carrying wine are the carefree matters of youth; today, the mood is simply not the same.
 
@@ -37,8 +37,6 @@ Dad is now quietly waiting to retire. He says it’ll be nice to step down, that
 They say a son's personality grows more and more like his father's. I used to think Dad lived too exhausting a life, and I didn't want that for myself. But now I think... maybe it's not so bad.
 
 I hope Dad is doing well.
-
-{{< image src="/images/posts/My-Dad/My-Dad.png" alt="My-Dad" width="80%" >}}
 
 ---
 

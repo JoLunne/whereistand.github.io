@@ -48,7 +48,7 @@ hugo server -D
 
 ### 版权
 
-文章和图片版权归作者所有。想转载，先发邮件打个招呼：
+文章和图片版权归作者所有。未经许可请勿转载。
 
 ---
 
@@ -92,4 +92,4 @@ You'll need the extended edition of [Hugo](https://gohugo.io/). Then open http:/
 
 ### Copyright
 
-All posts and images are copyrighted by the author. If you'd like to republish something, send me an email first: 
+All posts and images are copyrighted by the author. Please do not republish without permission.

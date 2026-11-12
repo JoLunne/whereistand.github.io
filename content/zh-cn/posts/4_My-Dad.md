@@ -1,7 +1,7 @@
 ---
 title: "我和我爸"
 date: 2026-04-05T01:00:00+01:00
-lastmod: 2026-04-05T01:00:00+01:00
+lastmod: 2026-11-12T22:49:00+01:00
 draft: false
 categories: ["世界赠予我的"]
 
@@ -37,8 +37,6 @@ categories: ["世界赠予我的"]
 都说儿子性格会越来越像爹，从前我觉得我爸活的太累了，我不想。但现在觉得，也不错吧。
 
 希望我爸一切都好。
-
-{{< image src="/images/posts/My-Dad/My-Dad.png" alt="My-Dad" width="80%" >}}
 
 ---
 

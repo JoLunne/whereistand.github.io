@@ -1,14 +1,14 @@
 ---
 title: "Grandma and I"
 date: 2026-10-25T02:06:00+02:00
-lastmod: 2026-10-25T02:06:00+02:00
+lastmod: 2026-11-12T22:49:00+01:00
 draft: false
 categories: ["Life's Gift"]
 
 # featuredImage:
 # featuredImagePreview:
 ---
-Before my parents came to visit me in Sweden this July, I made a point of video-calling Dad, my dad, and asking him to bring every old photo he had so I could put them all in the cloud. I suppose I'm getting older. Old things have started to feel precious, I want to hold on to them, and I've begun to feel a small sense of duty about passing memories down. As *Coco* taught us, you only truly disappear when no one in the world remembers you anymore. Speaking of photos, I've always wanted to have AI restore some of the old ones and colorize the black-and-white ones. But I don't know how Dad would feel seeing his mother, or relatives from even further back, suddenly in color. That's probably something I should do on my own, without making a thing of it.
+Before my parents came to visit me in Sweden this July, I made a point of video-calling my dad and asking him to bring every old photo he had so I could put them all in the cloud. I suppose I'm getting older. Old things have started to feel precious, I want to hold on to them, and I've begun to feel a small sense of duty about passing memories down. As *Coco* taught us, you only truly disappear when no one in the world remembers you anymore. Speaking of photos, I've always wanted to have AI restore some of the old ones and colorize the black-and-white ones. But I don't know how Dad would feel seeing his mother, or relatives from even further back, suddenly in color. That's probably something I should do on my own, without making a thing of it.
 
 ---
 

@@ -49,7 +49,6 @@ enableEmoji = true
     # 作者配置
     [params.author]
         name = "Joey"
-        email = ""
         link = "https://whereistand.xyz"
 
     # Header config
@@ -103,7 +102,6 @@ enableEmoji = true
     # Social config in home page
     # 主页的社交信息设置
     [params.social]
-        Email = ""
         RSS = true
     
     [params.page]
