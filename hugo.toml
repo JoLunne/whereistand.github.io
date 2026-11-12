@@ -48,7 +48,7 @@ enableEmoji = true
     # Author config
     # 作者配置
     [params.author]
-        name = "Joey"
+        name = "JoLunne"
         link = "https://whereistand.xyz"
 
     # Header config

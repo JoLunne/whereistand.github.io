@@ -3,7 +3,6 @@ title: "About Me"
 date: 2026-10-24T22:00:00+02:00
 lastmod: 2026-10-24T22:00:00+02:00
 draft: false
-# Draft: covers the blog only; the personal introduction is for Joey to write
 ---
 
 在场 (zài chǎng) means "being there". In English, this blog is called Where I Stand.
